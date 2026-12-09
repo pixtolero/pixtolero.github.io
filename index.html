@@ -4,6 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#151114">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://pixtolero.github.io/">
   <meta name="description" content="Open-source War Thunder companion tools for Linux: Ground RB lineups, squadron management and datamine analysis.">
   <link rel="icon" href="https://avatars.githubusercontent.com/u/19724592?v=4" type="image/png">
   <meta property="og:type" content="website">
@@ -66,10 +68,12 @@
     @media(max-width:850px){.hero{grid-template-columns:1fr;padding:75px 0 55px}.hero-art{min-height:250px}.grid{grid-template-columns:repeat(2,1fr)}.install-grid{grid-template-columns:repeat(2,1fr)}.tag-c{right:7%}}
     @media(max-width:580px){.wrap{width:min(100% - 30px,1120px)}header{height:70px}.nav-right{gap:12px}.nav-link{display:none}.brand{font-size:16px}.hero{padding-top:62px}h1{font-size:47px}.hero-copy{font-size:15px}.hero-art{min-height:220px}.orb{width:180px;height:180px}.orb-core{font-size:58px}.grid{grid-template-columns:1fr}.install-grid{grid-template-columns:1fr}.card{min-height:0}.community-box{align-items:flex-start;flex-direction:column;padding:25px}.section-head{align-items:flex-start;flex-direction:column}.foot{align-items:flex-start;flex-direction:column}}
 
-    .lightbox{position:fixed;inset:0;z-index:20;display:none;align-items:center;justify-content:center;padding:28px;background:#080609ed;backdrop-filter:blur(10px)}
-    .lightbox.open{display:flex}.lightbox img{display:block;max-width:min(1100px,94vw);max-height:86vh;width:auto;height:auto;object-fit:contain;border:1px solid #d4b15e66;border-radius:12px;box-shadow:0 24px 80px #000b}
+    .gallery{position:relative;margin:0 0 19px}.gallery .shot{margin:0}.gallery-controls{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:8px;color:#aab3c4;font-size:10px;font-variant-numeric:tabular-nums}.gallery-controls button,.lightbox-nav{width:30px;height:28px;border:1px solid #d4b15e55;border-radius:7px;background:#211f16;color:#f0d58b;font-size:19px;line-height:1;cursor:pointer}.gallery-controls button:disabled{opacity:.3;cursor:default}.gallery-controls button:not(:disabled):hover,.lightbox-nav:hover{background:#927d3f;color:white}
+    .lightbox{position:fixed;inset:0;z-index:20;display:none;align-items:center;justify-content:center;gap:18px;padding:60px 24px 28px;background:#080609ed;backdrop-filter:blur(10px)}
+    .lightbox.open{display:flex}.lightbox figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:10px;max-width:calc(100vw - 150px)}.lightbox img{display:block;max-width:min(1100px,80vw);max-height:82vh;width:auto;height:auto;object-fit:contain;border:1px solid #d4b15e66;border-radius:12px;box-shadow:0 24px 80px #000b}.lightbox-count{color:#c7b9bd;font-size:12px}
     .lightbox-close{position:absolute;top:18px;right:22px;width:44px;height:44px;border-radius:50%;border:1px solid #ffffff35;background:#211f16;color:#fff;font-size:26px;cursor:pointer}
-    .lightbox-close:hover{background:#927d3f}.shot:focus-visible,.lightbox-close:focus-visible{outline:2px solid #f0d58b;outline-offset:4px}
+    .lightbox-close:hover{background:#927d3f}.shot:focus-visible,.lightbox button:focus-visible{outline:2px solid #f0d58b;outline-offset:4px}
+    @media(max-width:580px){.lightbox{gap:7px;padding:58px 8px 20px}.lightbox figure{max-width:calc(100vw - 86px)}.lightbox img{max-width:100%;max-height:75vh}.lightbox-nav{width:30px;flex:none}}
     @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
   </style>
 </head>
@@ -109,19 +113,19 @@
     <div class="section-head"><div><div class="section-kicker" data-i18n="selected">WHAT I'VE BUILT</div><h2 data-i18n="projectsTitle">Selected projects</h2></div><div class="section-note" data-i18n="projectCount">3 Linux apps for War Thunder</div></div>
     <div class="grid">
       <article class="card">
-        <div class="card-top"><img class="app-icon" src="https://raw.githubusercontent.com/pixtolero/wt-br-lineups/main/packaging/icons/128x128/io.github.pixtolero.WtBrLineups.png" alt="WT BR Lineups app icon"><span class="pill" data-i18n="featured">FEATURED</span></div><a class="shot" href="#screenshot-viewer" data-lightbox><img src="https://raw.githubusercontent.com/pixtolero/wt-br-lineups/main/screenshots/gui.png" alt="WT BR Lineups GTK4 interface screenshot" loading="lazy"></a>
+        <div class="card-top"><img class="app-icon" src="https://raw.githubusercontent.com/pixtolero/wt-br-lineups/main/packaging/icons/128x128/io.github.pixtolero.WtBrLineups.png" alt="WT BR Lineups app icon"><span class="pill" data-i18n="featured">FEATURED</span></div><div class="gallery" data-gallery="br"><a class="shot" href="#screenshot-viewer" data-lightbox><img src="https://raw.githubusercontent.com/pixtolero/wt-br-lineups/main/screenshots/gui.png" alt="WT BR Lineups GTK4 interface" loading="lazy" decoding="async"></a><div class="gallery-controls"><button type="button" data-gallery-prev aria-label="Previous screenshot" disabled>&lsaquo;</button><span data-gallery-count aria-live="polite">1 / 2</span><button type="button" data-gallery-next aria-label="Next screenshot">&rsaquo;</button></div></div>
         <h3>WT BR Lineups</h3><p data-i18n="brDesc">A Linux tool that builds Ground RB vehicle lineups for War Thunder from current datamined Battle Ratings. Includes a CLI, PDF reports and a GTK4 desktop app.</p>
         <div class="chips"><span class="chip">Python</span><span class="chip">GTK4</span><span class="chip">PDF</span><span class="chip">Linux</span></div>
         <div class="card-links"><a href="https://github.com/pixtolero/wt-br-lineups" target="_blank" rel="noopener" data-i18n="sourceCode">SOURCE CODE ↗</a><a href="https://github.com/pixtolero/wt-br-lineups#installation" target="_blank" rel="noopener" data-i18n="installGuide">INSTALL GUIDE ↗</a><span class="arrow">01 / 03</span></div>
       </article>
       <article class="card">
-        <div class="card-top"><img class="app-icon" src="https://raw.githubusercontent.com/pixtolero/wt-datamines-auto-analyzer/main/packaging/icons/128x128/io.github.pixtolero.WtDataminesAutoAnalyzer.png" alt="WT Datamines Auto Analyzer app icon"><span class="pill" data-i18n="automation">AUTOMATION</span></div><a class="shot" href="#screenshot-viewer" data-lightbox><img src="https://raw.githubusercontent.com/pixtolero/wt-datamines-auto-analyzer/main/screenshots/new-vehicles.png" alt="WT Datamines Auto Analyzer interface screenshot" loading="lazy"></a>
+        <div class="card-top"><img class="app-icon" src="https://raw.githubusercontent.com/pixtolero/wt-datamines-auto-analyzer/main/packaging/icons/128x128/io.github.pixtolero.WtDataminesAutoAnalyzer.png" alt="WT Datamines Auto Analyzer app icon"><span class="pill" data-i18n="automation">AUTOMATION</span></div><div class="gallery" data-gallery="datamines"><a class="shot" href="#screenshot-viewer" data-lightbox><img src="https://raw.githubusercontent.com/pixtolero/wt-datamines-auto-analyzer/main/screenshots/new-vehicles.png" alt="WT Datamines Auto Analyzer new vehicles view" loading="lazy" decoding="async"></a><div class="gallery-controls"><button type="button" data-gallery-prev aria-label="Previous screenshot" disabled>&lsaquo;</button><span data-gallery-count aria-live="polite">1 / 3</span><button type="button" data-gallery-next aria-label="Next screenshot">&rsaquo;</button></div></div>
         <h3>WT Datamines Auto Analyzer</h3><p data-i18n="datamineDesc">A Linux app that monitors War Thunder datamine commits and turns raw changes into readable summaries. Includes a GTK4 GUI, terminal mode, background monitoring and optional Discord alerts.</p>
         <div class="chips"><span class="chip">Python</span><span class="chip">GTK4</span><span class="chip">Datamine</span><span class="chip">Discord</span></div>
         <div class="card-links"><a href="https://github.com/pixtolero/wt-datamines-auto-analyzer" target="_blank" rel="noopener" data-i18n="sourceCode">SOURCE CODE ↗</a><a href="https://github.com/pixtolero/wt-datamines-auto-analyzer#installation" target="_blank" rel="noopener" data-i18n="installGuide">INSTALL GUIDE ↗</a><span class="arrow">02 / 03</span></div>
       </article>
       <article class="card">
-        <div class="card-top"><img class="app-icon" src="https://raw.githubusercontent.com/pixtolero/wt-platoon/main/data/io.github.pixtolero.WTPlatoon.svg" alt="WT-Platoon app icon"><span class="pill" data-i18n="squadronManager">SQUADRON</span></div><a class="shot" href="#screenshot-viewer" data-lightbox><img src="https://raw.githubusercontent.com/pixtolero/wt-platoon/main/docs/screenshots/overview.png" alt="WT-Platoon GTK4 squadron overview screenshot" loading="lazy"></a>
+        <div class="card-top"><img class="app-icon" src="https://raw.githubusercontent.com/pixtolero/wt-platoon/main/data/io.github.pixtolero.WTPlatoon.svg" alt="WT-Platoon app icon"><span class="pill" data-i18n="squadronManager">SQUADRON</span></div><div class="gallery" data-gallery="platoon"><a class="shot" href="#screenshot-viewer" data-lightbox><img src="https://raw.githubusercontent.com/pixtolero/wt-platoon/main/docs/screenshots/overview.png" alt="WT Platoon squadron overview" loading="lazy" decoding="async"></a><div class="gallery-controls"><button type="button" data-gallery-prev aria-label="Previous screenshot" disabled>&lsaquo;</button><span data-gallery-count aria-live="polite">1 / 4</span><button type="button" data-gallery-next aria-label="Next screenshot">&rsaquo;</button></div></div>
         <h3>WT Platoon</h3><p data-i18n="platoonDesc">A Linux squadron manager for War Thunder. Search and filter members, track squadron ratings and activity history, view the Squadron Battles schedule, and export member data to CSV.</p>
         <div class="chips"><span class="chip">Python</span><span class="chip">GTK4</span><span class="chip">SQLite</span><span class="chip">Linux</span></div>
         <div class="card-links"><a href="https://github.com/pixtolero/wt-platoon" target="_blank" rel="noopener" data-i18n="sourceCode">SOURCE CODE ↗</a><a href="https://github.com/pixtolero/wt-platoon#install" target="_blank" rel="noopener" data-i18n="installGuide">INSTALL GUIDE ↗</a><span class="arrow">03 / 03</span></div>
@@ -149,7 +153,9 @@ cd wt-platoon
 <footer><div class="wrap foot"><strong>PIXTOLERO</strong><span data-i18n="footer">Independent projects · Open source · Built with curiosity</span><a href="https://github.com/pixtolero" target="_blank" rel="noopener">GITHUB ↗</a></div><div class="wrap legal"><span data-i18n="disclaimer">Unofficial fan-made tools. Not affiliated with or endorsed by Gaijin Entertainment. All three projects are released under the MIT License.</span> · <a href="https://github.com/pixtolero/wt-br-lineups/blob/main/LICENSE">WT BR Lineups</a> · <a href="https://github.com/pixtolero/wt-datamines-auto-analyzer/blob/main/LICENSE">WT Datamines Auto Analyzer</a></div></footer>
 <div class="lightbox" id="screenshot-viewer" role="dialog" aria-modal="true" aria-label="Application screenshot viewer" aria-hidden="true">
   <button class="lightbox-close" type="button" aria-label="Close screenshot">&times;</button>
-  <img src="" alt="">
+  <button class="lightbox-nav lightbox-prev" type="button" aria-label="Previous screenshot">&lsaquo;</button>
+  <figure><img src="" alt=""><figcaption class="lightbox-count" aria-live="polite"></figcaption></figure>
+  <button class="lightbox-nav lightbox-next" type="button" aria-label="Next screenshot">&rsaquo;</button>
 </div>
 <script>
 const translations = {
@@ -161,22 +167,45 @@ it:{online:"online",navProjects:"PROGETTI",navCommunity:"COMMUNITY",eyebrow:"SVI
 ru:{online:"в сети",navProjects:"ПРОЕКТЫ",navCommunity:"СООБЩЕСТВО",eyebrow:"НЕЗАВИСИМЫЙ РАЗРАБОТЧИК · OPEN SOURCE",heroLine1:"Инструменты War Thunder",heroLine2:"для Linux.",heroCopy:"Настольные инструменты с открытым кодом для War Thunder под Linux: сетапы Ground RB, управление полком и анализ датамайна.",explore:"Посмотреть проекты",selected:"МОИ РАБОТЫ",projectsTitle:"Избранные проекты",projectCount:"3 инструмента Linux для War Thunder",featured:"РЕКОМЕНДУЕМ",brDesc:"Linux-инструмент для создания сетапов Ground RB в War Thunder на основе Battle Rating из датамайна. Включает CLI, PDF-отчёты и приложение GTK4.",datamineDesc:"Linux-приложение для отслеживания коммитов датамайна War Thunder и создания понятных сводок. GUI GTK4, терминал, фоновый мониторинг и уведомления Discord.",sourceCode:"ИСХОДНЫЙ КОД ↗",releases:"РЕЛИЗЫ ↗",automation:"АВТОМАТИЗАЦИЯ",communityKicker:"ПРИСОЕДИНЯЙТЕСЬ",communityTitle:"Общайтесь, делитесь и создавайте.",communityCopy:"Есть вопросы, отзывы или идеи? Хотите следить за проектами? Присоединяйтесь к серверу Pixtolero в Discord.",joinDiscord:"Войти в Discord",footer:"Независимые проекты · Открытый код · Создано с любопытством",installGuide:"ИНСТРУКЦИЯ ПО УСТАНОВКЕ ↗",quickStart:"НАЧАЛО РАБОТЫ",installTitle:"Установка в Linux",installNote:"Клонируйте, установите, запустите.",brInstallNote:"Установите зависимости GTK4 для своего дистрибутива и выполните:",dmInstallNote:"Сначала установите GTK4, libadwaita и Python requests, затем выполните:",fullInstructions:"ПОЛНАЯ ИНСТРУКЦИЯ ↗",disclaimer:"Неофициальные фанатские инструменты. Не связаны с Gaijin Entertainment и не одобрены компанией. Все три проекта распространяются по лицензии MIT.",squadronManager:"УПРАВЛЕНИЕ ЭСКАДРОЙ",platoonDesc:"Менеджер эскадрильи War Thunder для Linux. Поиск и фильтрация участников, отслеживание рейтинга и истории активности, расписание эскадренных боёв и экспорт данных в CSV.",platoonInstallNote:"Установите GTK4, libadwaita, PyGObject, requests и Beautiful Soup, затем выполните:"}
 };
 
-const lightbox=document.getElementById("screenshot-viewer");
-const lightboxImage=lightbox.querySelector("img");
-const closeLightbox=()=>{lightbox.classList.remove("open");lightbox.setAttribute("aria-hidden","true");lightboxImage.src="";document.body.style.overflow="";};
+const galleryData={
+  br:[
+    ["https://raw.githubusercontent.com/pixtolero/wt-br-lineups/main/screenshots/gui.png","WT BR Lineups GTK4 interface"],
+    ["https://raw.githubusercontent.com/pixtolero/wt-br-lineups/main/screenshots/pdf.png","WT BR Lineups PDF report"]
+  ],
+  datamines:[
+    ["https://raw.githubusercontent.com/pixtolero/wt-datamines-auto-analyzer/main/screenshots/new-vehicles.png","WT Datamines Auto Analyzer new vehicles view"],
+    ["https://raw.githubusercontent.com/pixtolero/wt-datamines-auto-analyzer/main/screenshots/commit-details.png","WT Datamines Auto Analyzer commit details"],
+    ["https://raw.githubusercontent.com/pixtolero/wt-datamines-auto-analyzer/main/screenshots/preferences.png","WT Datamines Auto Analyzer preferences"]
+  ],
+  platoon:[
+    ["https://raw.githubusercontent.com/pixtolero/wt-platoon/main/docs/screenshots/overview.png","WT Platoon squadron overview"],
+    ["https://raw.githubusercontent.com/pixtolero/wt-platoon/main/docs/screenshots/members.png","WT Platoon members"],
+    ["https://raw.githubusercontent.com/pixtolero/wt-platoon/main/docs/screenshots/history.png","WT Platoon activity history"],
+    ["https://raw.githubusercontent.com/pixtolero/wt-platoon/main/docs/screenshots/sre.png","WT Platoon squadron rating evolution"]
+  ]
+};
+document.querySelectorAll("[data-gallery]").forEach(gallery=>{
+  const items=galleryData[gallery.dataset.gallery];let index=0;
+  const image=gallery.querySelector(".shot img"),count=gallery.querySelector("[data-gallery-count]");
+  const prev=gallery.querySelector("[data-gallery-prev]"),next=gallery.querySelector("[data-gallery-next]");
+  const render=()=>{image.src=items[index][0];image.alt=items[index][1];count.textContent=(index+1)+" / "+items.length;prev.disabled=index===0;next.disabled=index===items.length-1;};
+  prev.addEventListener("click",()=>{if(index>0){index--;render();}});
+  next.addEventListener("click",()=>{if(index<items.length-1){index++;render();}});
+  gallery.addEventListener("click",event=>{if(event.target.closest("[data-lightbox]"))gallery.dataset.activeIndex=String(index);});
+});
+const lightbox=document.getElementById("screenshot-viewer"),lightboxImage=lightbox.querySelector("img");
+let activeGallery=null,activeIndex=0,previousFocus=null;
+const renderLightbox=()=>{const items=galleryData[activeGallery];lightboxImage.src=items[activeIndex][0];lightboxImage.alt=items[activeIndex][1];lightbox.querySelector(".lightbox-count").textContent=(activeIndex+1)+" / "+items.length;lightbox.querySelector(".lightbox-prev").disabled=activeIndex===0;lightbox.querySelector(".lightbox-next").disabled=activeIndex===items.length-1;};
+const closeLightbox=()=>{lightbox.classList.remove("open");lightbox.setAttribute("aria-hidden","true");lightboxImage.src="";document.body.style.overflow="";if(previousFocus)previousFocus.focus();};
 document.querySelectorAll("[data-lightbox]").forEach(link=>link.addEventListener("click",event=>{
-  event.preventDefault();
-  const image=link.querySelector("img");
-  lightboxImage.src=image.currentSrc||image.src;
-  lightboxImage.alt=image.alt;
-  lightbox.classList.add("open");
-  lightbox.setAttribute("aria-hidden","false");
-  document.body.style.overflow="hidden";
-  lightbox.querySelector(".lightbox-close").focus();
+  event.preventDefault();const gallery=link.closest("[data-gallery]");activeGallery=gallery.dataset.gallery;activeIndex=Number(gallery.dataset.activeIndex||0);previousFocus=link;
+  renderLightbox();lightbox.classList.add("open");lightbox.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";lightbox.querySelector(".lightbox-close").focus();
 }));
 lightbox.querySelector(".lightbox-close").addEventListener("click",closeLightbox);
+lightbox.querySelector(".lightbox-prev").addEventListener("click",()=>{if(activeIndex>0){activeIndex--;renderLightbox();}});
+lightbox.querySelector(".lightbox-next").addEventListener("click",()=>{if(activeIndex<galleryData[activeGallery].length-1){activeIndex++;renderLightbox();}});
 lightbox.addEventListener("click",event=>{if(event.target===lightbox)closeLightbox();});
-document.addEventListener("keydown",event=>{if(event.key==="Escape"&&lightbox.classList.contains("open"))closeLightbox();});
+document.addEventListener("keydown",event=>{if(!lightbox.classList.contains("open"))return;if(event.key==="Escape")closeLightbox();if(event.key==="ArrowLeft"&&activeIndex>0){activeIndex--;renderLightbox();}if(event.key==="ArrowRight"&&activeIndex<galleryData[activeGallery].length-1){activeIndex++;renderLightbox();}});
 
 const DISCORD_INVITE="mfHUSGbaJN";
 async function loadDiscordOnline(){
