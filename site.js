@@ -46,6 +46,39 @@
     } catch {}
   });
 
+  // Home page: newest app releases from GitHub, mixed with the hand-written skin entries.
+  (async () => {
+    const list = document.getElementById('news');
+    if (!list) return;
+    const apps = { 'wt-myhangar': 'My Hangar', 'wt-datamines-auto-analyzer': 'Datamines Auto Analyzer',
+      'wt-br-lineups': 'BR Lineups', 'wt-platoon': 'WT Platoon', 'wt-leeks': 'Leaks Tracker' };
+    const rows = [...list.children];
+    const isApp = (row) => row.children[1].textContent.trim() === 'App';
+    const template = rows.find(isApp);
+    if (!template) return;
+    try {
+      const releases = await Promise.all(Object.entries(apps).map(async ([repo, name]) => {
+        const res = await fetch(`https://api.github.com/repos/pixtolero/${repo}/releases/latest`);
+        if (!res.ok) throw new Error(res.status);
+        const r = await res.json();
+        const date = new Date(r.published_at);
+        if (!r.tag_name || Number.isNaN(date.getTime())) throw new Error('incomplete release');
+        const row = template.cloneNode(true);
+        row.lastElementChild.textContent = `${name} ${r.tag_name}`;
+        return { row, date };
+      }));
+      const others = rows.filter((row) => !isApp(row)).map((row) => ({ row, date: times.find((t) => t[0] === row.querySelector('time'))[1] }));
+      const latest = [...releases, ...others].sort((a, b) => b.date - a.date).slice(0, 4);
+      latest.forEach(({ row, date }) => {
+        const time = row.querySelector('time');
+        const known = times.find((t) => t[0] === time);
+        if (!known) times.push([time, date]);
+      });
+      list.replaceChildren(...latest.map((x) => x.row));
+      apply(select.value);
+    } catch {} // GitHub unreachable or rate limited: keep the written list
+  })();
+
   // Tabs
   const chosen = {};
   document.addEventListener('click', (e) => {
