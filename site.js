@@ -59,3 +59,35 @@
     if (cmd) cmd.textContent = JSON.parse(cmd.dataset.cmds)[chosen.app || 0][chosen.distro || 0];
   });
 })();
+
+// Screenshot galleries with arrows, swipe and full screen zoom
+(() => {
+  const box = document.getElementById('lightbox');
+  if (!box) return;
+  const big = box.querySelector('img');
+  let current;
+  const state = (g) => { const imgs = [...g.querySelectorAll('.zoom img')]; return { imgs, i: imgs.findIndex((x) => !x.hidden) }; };
+  const show = () => { const { imgs, i } = state(current); big.src = imgs[i].src; big.alt = imgs[i].alt; };
+  const step = (g, d) => {
+    const { imgs, i } = state(g), n = (i + d + imgs.length) % imgs.length;
+    imgs[i].hidden = true; imgs[n].hidden = false;
+    g.querySelector('.count').textContent = `${n + 1} / ${imgs.length}`;
+  };
+  const move = (d) => { step(current, d); show(); };
+  const swipe = (el, fn) => {
+    let x = null;
+    el.addEventListener('touchstart', (e) => { x = e.touches[0].clientX; }, { passive: true });
+    el.addEventListener('touchend', (e) => { const d = e.changedTouches[0].clientX - x; if (Math.abs(d) > 40) fn(d < 0 ? 1 : -1); });
+  };
+  document.querySelectorAll('.gallery').forEach((g) => {
+    g.querySelector('.prev').addEventListener('click', () => step(g, -1));
+    g.querySelector('.next').addEventListener('click', () => step(g, 1));
+    g.querySelector('.zoom').addEventListener('click', () => { current = g; show(); box.showModal(); });
+    swipe(g, (d) => step(g, d));
+  });
+  box.querySelector('.prev').addEventListener('click', () => move(-1));
+  box.querySelector('.next').addEventListener('click', () => move(1));
+  box.addEventListener('click', (e) => { if (e.target === box || e.target.closest('.close')) box.close(); });
+  box.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') move(-1); if (e.key === 'ArrowRight') move(1); });
+  swipe(box, move);
+})();

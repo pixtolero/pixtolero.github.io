@@ -8,3 +8,16 @@ h1,h2{overflow-wrap:break-word}
 .tab{min-height:44px;padding:0 16px;border:1px solid #ffa05c;border-radius:4px;background:#151114;color:#f3ede8;font:600 16px 'Source Sans 3',sans-serif;cursor:pointer}
 .tab[aria-pressed="true"]{background:#ffa05c;color:#151114}
 .cmd{padding:24px;background:#0c0a0b;border-radius:6px;font:15px 'JetBrains Mono',monospace;overflow-x:auto;white-space:nowrap}
+.gallery{flex:1 1 480px;min-width:0;max-width:580px;position:relative;align-self:flex-start}
+.gallery .zoom{display:block;width:100%;aspect-ratio:4/3;padding:0;background:#0c0a0b;border:1px solid #35292f;border-radius:4px;overflow:hidden;cursor:zoom-in}
+.gallery .zoom img{width:100%;height:100%;object-fit:contain;transition:transform .35s}
+.gallery .zoom:hover img{transform:scale(1.08)}
+.arrow,.close{position:absolute;width:44px;height:44px;border:1px solid #ffa05c;border-radius:50%;background:rgba(21,17,20,.85);color:#ffa05c;font-size:28px;line-height:1;cursor:pointer}
+.arrow{top:50%;margin-top:-22px}.prev{left:8px}.next{right:8px}
+.count{position:absolute;right:8px;bottom:8px;padding:2px 8px;border-radius:4px;background:rgba(21,17,20,.85);color:#f3ede8;font-size:14px;pointer-events:none}
+#lightbox{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:rgba(10,8,9,.95);overflow:hidden}
+#lightbox[open]{display:flex;align-items:center;justify-content:center}
+#lightbox img{max-width:94%;max-height:88%;animation:pop .25s}
+.close{top:12px;right:12px}
+@keyframes pop{from{transform:scale(.85);opacity:0}}
+@media (prefers-reduced-motion:reduce){.gallery .zoom img{transition:none}.gallery .zoom:hover img{transform:none}#lightbox img{animation:none}}
