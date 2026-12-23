@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#151114">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://pixtolero.github.io/sound-mod.html">
+<link rel="icon" href="https://avatars.githubusercontent.com/u/19724592?v=4" type="image/png">
+<title>Pixtolero — Sound mod</title>
+<meta name="description" content="Open-source War Thunder tools for Linux, a historical music mod and Girls und Panzer tank skins by Pixtolero.">
+<meta property="og:title" content="Pixtolero — Sound mod">
+<meta property="og:description" content="Open-source War Thunder tools for Linux, a historical music mod and Girls und Panzer tank skins by Pixtolero.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pixtolero.github.io/sound-mod.html">
+<meta property="og:image" content="https://pixtolero.github.io/assets/mod-cover.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div style="background: #151114; color: #f3ede8; font-family: 'Source Sans 3', sans-serif; font-size: 17px; line-height: 1.55">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px">
+<nav style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 0; border-bottom: 1px solid #35292f">
+<a href="index.html" style="font-family: 'Oswald', sans-serif; font-size: 28px; font-weight: 700; letter-spacing: 3px; color: #f3ede8">PIXTOLERO</a>
+<div style="display: flex; flex-wrap: wrap; gap: 28px; align-items: center">
+<a href="index.html" style="color: #f3ede8">Home</a>
+<a href="apps.html" style="color: #f3ede8">Linux apps</a>
+<a href="sound-mod.html" style="color: #ffa05c; font-weight: 600">Sound mod</a>
+<a href="gup-skins.html" style="color: #f3ede8">GuP skins</a>
+<select aria-label="Language" id="lang" style="min-height: 44px; padding: 0 10px; background: #151114; color: #f3ede8; border: 1px solid #5a4a52; border-radius: 4px; font-size: 16px"><option value="en">English</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="es">Español</option><option value="it">Italiano</option><option value="ru">Русский</option></select>
+<a href="https://discord.gg/mfHUSGbaJN" style="padding: 10px 18px; background: #ffa05c; color: #151114; font-weight: 600; border-radius: 4px">Join Discord</a>
+</div>
+</nav>
+<header style="padding: 64px 0; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 440px; min-width: 0">
+<h1 style="margin: 0; font-family: 'Oswald', sans-serif; font-size: clamp(32px, 8vw, 56px); line-height: 1; text-transform: uppercase">Historical music mod</h1>
+<p style="margin: 20px 0 28px; color: #c9bcc3; font-size: 20px">Military marches and songs for your War Thunder hangar, with their own victory and defeat themes.</p>
+<a href="https://live.warthunder.com/post/1188981/en/" style="display: inline-block; padding: 14px 24px; background: #ffa05c; color: #151114; font-weight: 600; border-radius: 4px">Download on WT Live</a>
+</div>
+<img src="assets/mod-cover.jpg" alt="Pixtolero Historical Musics Mod cover: tanks, warship, aircraft and nation flags" style="flex: 1 1 520px; min-width: 0; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px">
+</header>
+<section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px">
+<div style="background: #211a1e; padding: 24px; border-radius: 6px"><div style="font-family: 'Oswald', sans-serif; font-size: 40px; font-weight: 700">10 tracks</div>per main nation</div>
+<div style="background: #211a1e; padding: 24px; border-radius: 6px"><div style="font-family: 'Oswald', sans-serif; font-size: 40px; font-weight: 700">6 subtrees</div>with 7 tracks each</div>
+<div style="background: #211a1e; padding: 24px; border-radius: 6px"><div style="font-family: 'Oswald', sans-serif; font-size: 40px; font-weight: 700">3 seasons</div>Halloween, New Year, Chinese New Year</div>
+<div style="background: #211a1e; padding: 24px; border-radius: 6px"><div style="font-family: 'Oswald', sans-serif; font-size: 40px; font-weight: 700">Login theme</div>United Anthems, Maxime Goulet</div>
+</section>
+<section style="margin-top: 64px">
+<h2 style="margin: 0 0 16px; font-family: 'Oswald', sans-serif; font-size: 40px; text-transform: uppercase">Tracklists</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" class="tab" data-group="n" data-tab="0" aria-pressed="true">USA</button>
+<button type="button" class="tab" data-group="n" data-tab="1" aria-pressed="false">Germany</button>
+<button type="button" class="tab" data-group="n" data-tab="2" aria-pressed="false">USSR</button>
+<button type="button" class="tab" data-group="n" data-tab="3" aria-pressed="false">Britain</button>
+<button type="button" class="tab" data-group="n" data-tab="4" aria-pressed="false">Japan</button>
+<button type="button" class="tab" data-group="n" data-tab="5" aria-pressed="false">China</button>
+<button type="button" class="tab" data-group="n" data-tab="6" aria-pressed="false">Italy</button>
+<button type="button" class="tab" data-group="n" data-tab="7" aria-pressed="false">France</button>
+<button type="button" class="tab" data-group="n" data-tab="8" aria-pressed="false">Sweden</button>
+<button type="button" class="tab" data-group="n" data-tab="9" aria-pressed="false">Israel</button>
+<button type="button" class="tab" data-group="n" data-tab="10" aria-pressed="false">South Africa</button>
+<button type="button" class="tab" data-group="n" data-tab="11" aria-pressed="false">Australia</button>
+<button type="button" class="tab" data-group="n" data-tab="12" aria-pressed="false">Finland</button>
+<button type="button" class="tab" data-group="n" data-tab="13" aria-pressed="false">Hungary</button>
+<button type="button" class="tab" data-group="n" data-tab="14" aria-pressed="false">Thailand</button>
+<button type="button" class="tab" data-group="n" data-tab="15" aria-pressed="false">Belgium</button>
+</div>
+<div data-panel="n-0"><div style="margin-top: 20px; background: #211a1e; border-radius: 6px; padding: 32px; display: flex; flex-wrap: wrap; gap: 40px">
+<ol style="flex: 1 1 420px; margin: 0; padding-left: 24px">
+<li style="padding: 6px 0">Washington Post March</li><li style="padding: 6px 0">The Battle Cry of Freedom</li><li style="padding: 6px 0">Semper Fidelis</li><li style="padding: 6px 0">The Stars and Stripes Forever</li><li style="padding: 6px 0">Hail to the Chief</li><li style="padding: 6px 0">US Armed Forces Medley</li><li style="padding: 6px 0">When Johnny Comes Marching Home</li><li style="padding: 6px 0">The Caissons Go Rolling Along</li><li style="padding: 6px 0">Over There</li><li style="padding: 6px 0">Yankee Doodle</li>
+</ol>
+<div style="flex: 1 1 280px">
+<div style="color: #a8989f">Victory</div><div style="font-weight: 600; font-size: 20px">The Star-Spangled Banner</div>
+<div style="color: #a8989f; margin-top: 24px">Defeat</div><div style="font-weight: 600; font-size: 20px">How Are You, GI Joe?</div>
+</div>
+</div>
+</div>
+<div data-panel="n-1" hidden><div style="margin-top: 20px; background: #211a1e; border-radius: 6px; padding: 32px; display: flex; flex-wrap: wrap; gap: 40px">
+<ol style="flex: 1 1 420px; margin: 0; padding-left: 24px">
+<li style="padding: 6px 0">Großer Zapfenstreich</li><li style="padding: 6px 0">Alte Kameraden</li><li style="padding: 6px 0">Panzerlied</li><li style="padding: 6px 0">Drei Lilien</li><li style="padding: 6px 0">Unsere Panzerdivision</li><li style="padding: 6px 0">Rote Flieger</li><li style="padding: 6px 0">Lore, Lore, Lore</li><li style="padding: 6px 0">Luftwaffe March</li><li style="padding: 6px 0">Erika</li><li style="padding: 6px 0">Westerwaldlied</li>
+</ol>
+<div style="flex: 1 1 280px">
+<div style="color: #a8989f">Victory</div><div style="font-weight: 600; font-size: 20px">Das Deutschlandlied</div>
+<div style="color: #a8989f; margin-top: 24px">Defeat</div><div style="font-weight: 600; font-size: 20px">Lili Marleen</div>
+</div>
+</div>
+</div>
+<div data-panel="n-2" hidden><div style="margin-top: 20px; background: #211a1e; border-radius: 6px; padding: 32px; display: flex; flex-wrap: wrap; gap: 40px">
+<ol style="flex: 1 1 420px; margin: 0; padding-left: 24px">
+<li style="padding: 6px 0">March of the Defenders of Moscow</li><li style="padding: 6px 0">Kalinka</li><li style="padding: 6px 0">Let's Go</li><li style="padding: 6px 0">To Serve Russia</li><li style="padding: 6px 0">Tri Tankista</li><li style="padding: 6px 0">Through Valleys and Over Hills</li><li style="padding: 6px 0">Soviet March</li><li style="padding: 6px 0">The Sacred War</li><li style="padding: 6px 0">Katyusha</li><li style="padding: 6px 0">The Red Army Is the Strongest</li>
+</ol>
+<div style="flex: 1 1 280px">
+<div style="color: #a8989f">Victory</div><div style="font-weight: 600; font-size: 20px">Russian National Anthem</div>
+<div style="color: #a8989f; margin-top: 24px">Defeat</div><div style="font-weight: 600; font-size: 20px">Вы жертвою пали</div>
+</div>
+</div>
+</div>
+<div data-panel="n-3" hidden><div style="margin-top: 20px; background: #211a1e; border-radius: 6px; padding: 32px; display: flex; flex-wrap: wrap; gap: 40px">
+<ol style="flex: 1 1 420px; margin: 0; padding-left: 24px">
+<li style="padding: 6px 0">Battle of Britain March</li><li style="padding: 6px 0">Heart of Oak</li><li style="padding: 6px 0">The Dambusters March</li><li style="padding: 6px 0">633 Squadron</li><li style="padding: 6px 0">Land of Hope and Glory</li><li style="padding: 6px 0">RAF March Past</li><li style="padding: 6px 0">Vera Lynn, Land of Hope and Glory</li><li style="padding: 6px 0">Vera Lynn, We'll Meet Again</li><li style="padding: 6px 0">The British Grenadiers</li><li style="padding: 6px 0">Rule, Britannia!</li>
+</ol>
+<div style="flex: 1 1 280px">
+<div style="color: #a8989f">Victory</div><div style="font-weight: 600; font-size: 20px">God Save the King</div>
+<div style="color: #a8989f; margin-top: 24px">Defeat</div><div style="font-weight: 600; font-size: 20px">The Last Enemy / The Last Post</div>
+</div>
+</div>
+</div>
+<div data-panel="n-4" hidden><div style="margin-top: 20px; background: #211a1e; border-radius: 6px; padding: 32px; display: flex; flex-wrap: wrap; gap: 40px">
+<ol style="flex: 1 1 420px; margin: 0; padding-left: 24px">
+<li style="padding: 6px 0">Yuki no Shingun</li><li style="padding: 6px 0">Ara Washi no Uta</li><li style="padding: 6px 0">Rabaul Naval Air Corps</li><li style="padding: 6px 0">Umi Yukaba</li><li style="padding: 6px 0">Aikoku Kōshinkyoku</li><li style="padding: 6px 0">Sora no Shinpei</li><li style="padding: 6px 0">Gunkan Kōshinkyoku</li><li style="padding: 6px 0">Battōtai</li><li style="padding: 6px 0">Miyasan Miyasan</li>
+</ol>
+<div style="flex: 1 1 280px">
+<div style="color: #a8989f">Victory</div><div style="font-weight: 600; font-size: 20px">Kimigayo</div>
+<div style="color: #a8989f; margin-top: 24px">Defeat</div><div style="font-weight: 600; font-size: 20px">Sen'yu</div>
+</div>
+</div>
+</div>
+<div data-panel="n-5" hidden><div style="margin-top: 20px; background: #211a1e; border-radius: 6px; padding: 32px; display: flex; flex-wrap: wrap; gap: 40px">
+<ol style="flex: 1 1 420px; margin: 0; padding-left: 24px">
+<li style="padding: 6px 0">The Sword March</li><li style="padding: 6px 0">The Motherland Will Not Forget Me</li><li style="padding: 6px 0">March of the Chinese Air Force</li><li style="padding: 6px 0">The People's Navy Goes Forward</li><li style="padding: 6px 0">Military Anthem of the PLA</li><li style="padding: 6px 0">March of the Rocket Force</li><li style="padding: 6px 0">Battle Song of a Strong Force</li><li style="padding: 6px 0">March of Sweeping East Wind</li><li style="padding: 6px 0">March of Steel Torrent</li><li style="padding: 6px 0">When That Day Comes</li>
+</ol>
+<div style="flex: 1 1 280px">
+<div style="color: #a8989f">Victory</div><div style="font-weight: 600; font-size: 20px">March of the Volunteers</div>
+<div style="color: #a8989f; margin-top: 24px">Defeat</div><div style="font-weight: 600; font-size: 20px">Fireworks Fade Easily (choral)</div>
+</div>
+</div>
+</div>
+<div data-panel="n-6" hidden><div style="margin-top: 20px; background: #211a1e; border-radius: 6px; padding: 32px; display: flex; flex-wrap: wrap; gap: 40px">
+<ol style="flex: 1 1 420px; margin: 0; padding-left: 24px">
+<li style="padding: 6px 0">4 Maggio</li><li style="padding: 6px 0">Marcia d'ordinanza dell'Aeronautica</li><li style="padding: 6px 0">La parata d'eroi</li><li style="padding: 6px 0">La Ritirata</li><li style="padding: 6px 0">Suona la tromba</li><li style="padding: 6px 0">Bella Ciao</li><li style="padding: 6px 0">La guerra di Piero</li><li style="padding: 6px 0">Monte Nero</li><li style="padding: 6px 0">O Gorizia</li><li style="padding: 6px 0">Sul ponte di Perati</li>
+</ol>
+<div style="flex: 1 1 280px">
+<div style="color: #a8989f">Victory</div><div style="font-weight: 600; font-size: 20px">Il Canto degli Italiani</div>
+<div style="color: #a8989f; margin-top: 24px">Defeat</div><div style="font-weight: 600; font-size: 20px">Il Silenzio</div>
+</div>
+</div>
+</div>
+<div data-panel="n-7" hidden><div style="margin-top: 20px; background: #211a1e; border-radius: 6px; padding: 32px; display: flex; flex-wrap: wrap; gap: 40px">
+<ol style="flex: 1 1 420px; margin: 0; padding-left: 24px">
+<li style="padding: 6px 0">Marche lorraine</li><li style="padding: 6px 0">Marche de la Garde consulaire à Marengo</li><li style="padding: 6px 0">Marche de la 2e DB</li><li style="padding: 6px 0">Le Chant de l'Oignon</li><li style="padding: 6px 0">La Strasbourgeoise</li><li style="padding: 6px 0">Verdun ! On ne passe pas</li><li style="padding: 6px 0">Le Régiment de Sambre et Meuse</li><li style="padding: 6px 0">Le Chant du départ</li><li style="padding: 6px 0">Le Chant des Partisans</li><li style="padding: 6px 0">Le Boudin</li>
+</ol>
+<div style="flex: 1 1 280px">
+<div style="color: #a8989f">Victory</div><div style="font-weight: 600; font-size: 20px">La Marseillaise</div>
+<div style="color: #a8989f; margin-top: 24px">Defeat</div><div style="font-weight: 600; font-size: 20px">La Force L</div>
+</div>
+</div>
+</div>
+<div data-panel="n-8" hidden><div style="margin-top: 20px; background: #211a1e; border-radius: 6px; padding: 32px; display: flex; flex-wrap: wrap; gap: 40px">
+<ol style="flex: 1 1 420px; margin: 0; padding-left: 24px">
+<li style="padding: 6px 0">Flygvapnets Paradmarsch</li><li style="padding: 6px 0">Leopard Marsch</li><li style="padding: 6px 0">Till Flyget Marsch</li><li style="padding: 6px 0">Flygkadetten Marsch</li><li style="padding: 6px 0">Södermanlands Regementes Marsch</li><li style="padding: 6px 0">Pansarkamrater Marsch</li><li style="padding: 6px 0">Narvamarsch</li><li style="padding: 6px 0">Under Svea Banér</li><li style="padding: 6px 0">Viktoria Marsch</li><li style="padding: 6px 0">Under blågul fana</li>
+</ol>
+<div style="flex: 1 1 280px">
+<div style="color: #a8989f">Victory</div><div style="font-weight: 600; font-size: 20px">Du gamla, du fria</div>
+<div style="color: #a8989f; margin-top: 24px">Defeat</div><div style="font-weight: 600; font-size: 20px">Vid dagens slut</div>
+</div>
+</div>
+</div>
+<div data-panel="n-9" hidden><div style="margin-top: 20px; background: #211a1e; border-radius: 6px; padding: 32px; display: flex; flex-wrap: wrap; gap: 40px">
+<ol style="flex: 1 1 420px; margin: 0; padding-left: 24px">
+<li style="padding: 6px 0">Seu Tziona Nes va'Degel</li><li style="padding: 6px 0">Zemer HaPlugot</li><li style="padding: 6px 0">The IDF Is Marching</li><li style="padding: 6px 0">Mahar</li><li style="padding: 6px 0">On Silver Wings</li><li style="padding: 6px 0">Inshallah</li><li style="padding: 6px 0">Here in the Land of Our Forefathers</li><li style="padding: 6px 0">Hayalim Almonim</li><li style="padding: 6px 0">Alei Barikadot</li><li style="padding: 6px 0">Hava Nagila</li>
+</ol>
+<div style="flex: 1 1 280px">
+<div style="color: #a8989f">Victory</div><div style="font-weight: 600; font-size: 20px">Hatikvah</div>
+<div style="color: #a8989f; margin-top: 24px">Defeat</div><div style="font-weight: 600; font-size: 20px">Im Eshkachech Yerushalaim</div>
+</div>
+</div>
+</div>
+<div data-panel="n-10" hidden><div style="margin-top: 20px; background: #211a1e; border-radius: 6px; padding: 32px; display: flex; flex-wrap: wrap; gap: 40px">
+<ol style="flex: 1 1 420px; margin: 0; padding-left: 24px">
+<li style="padding: 6px 0">Silwer Pyltjie</li><li style="padding: 6px 0">Op patrollie</li><li style="padding: 6px 0">Margolet</li><li style="padding: 6px 0">Met vlieënde vaandels</li><li style="padding: 6px 0">Voorwarts</li>
+</ol>
+<div style="flex: 1 1 280px">
+<div style="color: #a8989f">Victory</div><div style="font-weight: 600; font-size: 20px">Nkosi Sikelel' iAfrika</div>
+<div style="color: #a8989f; margin-top: 24px">Defeat</div><div style="font-weight: 600; font-size: 20px">The Last Post</div>
+</div>
+</div>
+</div>
+<div data-panel="n-11" hidden><div style="margin-top: 20px; background: #211a1e; border-radius: 6px; padding: 32px; display: flex; flex-wrap: wrap; gap: 40px">
+<ol style="flex: 1 1 420px; margin: 0; padding-left: 24px">
+<li style="padding: 6px 0">Eagles of Australia</li><li style="padding: 6px 0">Australia Will Be There</li><li style="padding: 6px 0">Soldiers of the Queen</li><li style="padding: 6px 0">Waltzing Matilda</li><li style="padding: 6px 0">Grand March</li>
+</ol>
+<div style="flex: 1 1 280px">
+<div style="color: #a8989f">Victory</div><div style="font-weight: 600; font-size: 20px">Australian National Anthem</div>
+<div style="color: #a8989f; margin-top: 24px">Defeat</div><div style="font-weight: 600; font-size: 20px">Lest We Forget</div>
+</div>
+</div>
+</div>
+<div data-panel="n-12" hidden><div style="margin-top: 20px; background: #211a1e; border-radius: 6px; padding: 32px; display: flex; flex-wrap: wrap; gap: 40px">
+<ol style="flex: 1 1 420px; margin: 0; padding-left: 24px">
+<li style="padding: 6px 0">Suomi Marssi</li><li style="padding: 6px 0">Njet Molotoff!</li><li style="padding: 6px 0">Jääkärimarssi</li><li style="padding: 6px 0">Vapaussoturin valloituslaulu</li><li style="padding: 6px 0">Säkkijärven polkka</li>
+</ol>
+<div style="flex: 1 1 280px">
+<div style="color: #a8989f">Victory</div><div style="font-weight: 600; font-size: 20px">Maamme</div>
+<div style="color: #a8989f; margin-top: 24px">Defeat</div><div style="font-weight: 600; font-size: 20px">Lippulaulu</div>
+</div>
+</div>
+</div>
+<div data-panel="n-13" hidden><div style="margin-top: 20px; background: #211a1e; border-radius: 6px; padding: 32px; display: flex; flex-wrap: wrap; gap: 40px">
+<ol style="flex: 1 1 420px; margin: 0; padding-left: 24px">
+<li style="padding: 6px 0">Attila-induló</li><li style="padding: 6px 0">Klapka induló</li><li style="padding: 6px 0">Honvéd induló</li><li style="padding: 6px 0">Fejérváry induló</li><li style="padding: 6px 0">Horthy Miklós katonája vagyok</li>
+</ol>
+<div style="flex: 1 1 280px">
+<div style="color: #a8989f">Victory</div><div style="font-weight: 600; font-size: 20px">Himnusz</div>
+<div style="color: #a8989f; margin-top: 24px">Defeat</div><div style="font-weight: 600; font-size: 20px">Rákóczi March</div>
+</div>
+</div>
+</div>
+<div data-panel="n-14" hidden><div style="margin-top: 20px; background: #211a1e; border-radius: 6px; padding: 32px; display: flex; flex-wrap: wrap; gap: 40px">
+<ol style="flex: 1 1 420px; margin: 0; padding-left: 24px">
+<li style="padding: 6px 0">Soldier of Nation</li><li style="padding: 6px 0">Royal Thai Air Force March</li><li style="padding: 6px 0">March of the Royal Thai Armed Forces</li><li style="padding: 6px 0">Royal Thai Paratrooper March</li><li style="padding: 6px 0">The Royal Guards March</li>
+</ol>
+<div style="flex: 1 1 280px">
+<div style="color: #a8989f">Victory</div><div style="font-weight: 600; font-size: 20px">Phleng Chat Thai</div>
+<div style="color: #a8989f; margin-top: 24px">Defeat</div><div style="font-weight: 600; font-size: 20px">Remembrance of Siam</div>
+</div>
+</div>
+</div>
+<div data-panel="n-15" hidden><div style="margin-top: 20px; background: #211a1e; border-radius: 6px; padding: 32px; display: flex; flex-wrap: wrap; gap: 40px">
+<ol style="flex: 1 1 420px; margin: 0; padding-left: 24px">
+<li style="padding: 6px 0">Le Soldat belge</li><li style="padding: 6px 0">La Charge de Burkel</li><li style="padding: 6px 0">Marche de la Force aérienne</li><li style="padding: 6px 0">Marche des Chasseurs ardennais</li><li style="padding: 6px 0">Marche du 1er Carabiniers</li>
+</ol>
+<div style="flex: 1 1 280px">
+<div style="color: #a8989f">Victory</div><div style="font-weight: 600; font-size: 20px">La Brabançonne</div>
+<div style="color: #a8989f; margin-top: 24px">Defeat</div><div style="font-weight: 600; font-size: 20px">Last Post</div>
+</div>
+</div>
+</div></section>
+<section style="margin-top: 64px">
+<h2 style="margin: 0 0 16px; font-family: 'Oswald', sans-serif; font-size: 40px; text-transform: uppercase">Install in 3 steps</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px">
+<div style="background: #211a1e; padding: 24px; border-radius: 6px"><strong>1. Enable sound mods</strong><p style="margin: 8px 0 0; color: #c9bcc3">Edit config.blk as shown in the official guide.</p></div>
+<div style="background: #211a1e; padding: 24px; border-radius: 6px"><strong>2. Create the folder</strong><p style="margin: 8px 0 0; color: #c9bcc3">Add a folder named mod inside the game's sound folder.</p></div>
+<div style="background: #211a1e; padding: 24px; border-radius: 6px"><strong>3. Copy and play</strong><p style="margin: 8px 0 0; color: #c9bcc3">Put all .bank files in it, then launch the game.</p></div>
+</div>
+<p><a href="https://wiki.warthunder.com/Sound_modifications">Official sound modification guide →</a></p>
+</section>
+<footer style="padding: 40px 0; color: #a8989f; font-size: 15px">Unofficial fan-made mod. Music belongs to its respective owners. Not affiliated with Gaijin Entertainment.</footer>
+</div>
+</div>
+<script src="i18n.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

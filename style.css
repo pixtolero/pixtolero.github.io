@@ -1,0 +1,10 @@
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:#151114}
+img{max-width:100%}
+a{color:#ffa05c;text-decoration:none}a:hover{color:#ffc39a}
+[hidden]{display:none!important}
+h1,h2{overflow-wrap:break-word}
+@media (max-width:480px){h2{font-size:30px!important}}
+.tab{min-height:44px;padding:0 16px;border:1px solid #ffa05c;border-radius:4px;background:#151114;color:#f3ede8;font:600 16px 'Source Sans 3',sans-serif;cursor:pointer}
+.tab[aria-pressed="true"]{background:#ffa05c;color:#151114}
+.cmd{padding:24px;background:#0c0a0b;border-radius:6px;font:15px 'JetBrains Mono',monospace;overflow-x:auto;white-space:nowrap}
