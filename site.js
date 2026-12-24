@@ -124,3 +124,21 @@
   box.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') move(-1); if (e.key === 'ArrowRight') move(1); });
   swipe(box, move);
 })();
+
+// Members currently online on the Discord server (hidden if Discord does not answer)
+(() => {
+  const badge = document.getElementById('online');
+  if (!badge) return;
+  const refresh = async () => {
+    try {
+      const res = await fetch('https://discord.com/api/v10/invites/mfHUSGbaJN?with_counts=true');
+      if (!res.ok) return;
+      const n = (await res.json()).approximate_presence_count;
+      if (!Number.isInteger(n)) return;
+      badge.querySelector('.ver').textContent = n;
+      badge.hidden = false;
+    } catch {}
+  };
+  refresh();
+  setInterval(() => { if (!document.hidden) refresh(); }, 60000);
+})();

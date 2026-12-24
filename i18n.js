@@ -1,4 +1,5 @@
 window.I18N = {
+ "online on Discord": ["en ligne sur Discord","online auf Discord","en línea en Discord","online su Discord","в сети в Discord"],
  "Mostly Italian vehicles": ["Véhicules surtout italiens","Überwiegend italienische Fahrzeuge","Vehículos sobre todo italianos","Veicoli soprattutto italiani","В основном итальянская техника"],
  "Lineups": ["Lineups","Lineups","Alineaciones","Lineup","Сетапы"],
  "Pixtolero — War Thunder tools, mod and skins": [
