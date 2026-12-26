@@ -216,8 +216,6 @@
     const { images, index } = state(current);
     big.src = images[index].src;
     big.alt = images[index].alt;
-    big.setAttribute('width', images[index].getAttribute('width'));
-    big.setAttribute('height', images[index].getAttribute('height'));
   };
   const step = (gallery, direction) => {
     const { images, index } = state(gallery);
