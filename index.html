@@ -14,75 +14,81 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pixtolero.github.io/">
 <meta property="og:image" content="https://pixtolero.github.io/assets/mod-cover.jpg">
+<meta property="og:image:alt" content="Pixtolero Historical Musics Mod cover: tanks, warship, aircraft and nation flags">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pixtolero — War Thunder tools, mod and skins">
+<meta name="twitter:description" content="Open-source War Thunder tools for Linux, a historical music mod and Girls und Panzer tank skins by Pixtolero.">
+<meta name="twitter:image" content="https://pixtolero.github.io/assets/mod-cover.jpg">
+<meta name="twitter:image:alt" content="Pixtolero Historical Musics Mod cover: tanks, warship, aircraft and nation flags">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div style="background: #151114; color: #f3ede8; font-family: 'Source Sans 3', sans-serif; font-size: 17px; line-height: 1.55">
-<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px">
-<nav style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 0; border-bottom: 1px solid #35292f">
-<a href="index.html" style="display: inline-flex; align-items: center; gap: 12px; font-family: 'Oswald', sans-serif; font-size: 28px; font-weight: 700; letter-spacing: 3px; color: #f3ede8"><img src="assets/logo.png" alt="" width="64" height="64">PIXTOLERO</a>
-<div style="display: flex; flex-wrap: wrap; gap: 28px; align-items: center">
-<a href="index.html" style="color: #ffa05c; font-weight: 600">Home</a>
-<a href="apps.html" style="color: #f3ede8">Linux apps</a>
-<a href="sound-mod.html" style="color: #f3ede8">Sound mod</a>
-<a href="gup-skins.html" style="color: #f3ede8">GuP skins</a>
-<select aria-label="Language" id="lang" style="min-height: 44px; padding: 0 10px; background: #151114; color: #f3ede8; border: 1px solid #5a4a52; border-radius: 4px; font-size: 16px"><option value="en">English</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="es">Español</option><option value="it">Italiano</option><option value="ru">Русский</option></select>
-<a href="https://discord.gg/mfHUSGbaJN" style="padding: 10px 18px; background: #ffa05c; color: #151114; font-weight: 600; border-radius: 4px">Join Discord</a>
+<div class="site-shell">
+<div class="container">
+<nav class="site-nav">
+<a href="index.html" class="brand"><img src="assets/logo.png" alt="" width="64" height="64" decoding="async">PIXTOLERO</a>
+<div class="nav-links">
+<a href="index.html" class="nav-link active" aria-current="page">Home</a>
+<a href="apps.html" class="nav-link">Linux apps</a>
+<a href="sound-mod.html" class="nav-link">Sound mod</a>
+<a href="gup-skins.html" class="nav-link">GuP skins</a>
+<select aria-label="Language" id="lang" class="lang-select"><option value="en">English</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="es">Español</option><option value="it">Italiano</option><option value="ru">Русский</option></select>
+<a href="https://discord.gg/mfHUSGbaJN" class="button button-primary button-nav">Join Discord</a>
 </div>
 </nav>
-<header style="padding: 88px 0 56px">
-<h1 style="margin: 0; font-family: 'Oswald', sans-serif; font-size: clamp(48px, 11vw, 96px); line-height: 0.95; text-transform: uppercase; max-width: 900px">Make War Thunder your own.</h1>
-<p style="margin: 24px 0 0; max-width: 640px; font-size: 21px; color: #c9bcc3">Open-source Linux tools, a historical music mod and Girls und Panzer tank skins, all made by one independent creator.</p>
-<a id="online" hidden href="https://discord.gg/mfHUSGbaJN" style="display: inline-flex; align-items: center; gap: 8px; margin-top: 24px; min-height: 44px; padding: 0 16px; border: 1px solid #35292f; border-radius: 22px; color: #f3ede8"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #3ba55d"></span><strong class="ver"></strong> <span>online on Discord</span></a>
+<header class="home-header">
+<h1 class="home-title">Make War Thunder your own.</h1>
+<p class="home-lead">Open-source Linux tools, a historical music mod and Girls und Panzer tank skins, all made by one independent creator.</p>
+<a id="online" hidden href="https://discord.gg/mfHUSGbaJN" class="online-badge"><span aria-hidden="true" class="online-dot"></span><strong class="ver"></strong> <span>online on Discord</span></a>
 </header>
-<section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
-<article style="background: #211a1e; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column">
-<img src="assets/wt-br-lineups--home.jpg" alt="BR Lineups home screen" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top left">
-<div style="padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-family: 'Oswald', sans-serif; font-size: 38px; text-transform: uppercase">Linux apps</h2>
-<p style="margin: 0; color: #c9bcc3">Five GTK4 companions: lineups, datamines, squadron, leaks and hangar.</p>
-<a href="apps.html" style="font-weight: 600; padding: 10px 0">Explore the apps →</a>
+<section class="home-grid">
+<article class="home-card">
+<img src="assets/wt-br-lineups--home.webp" alt="BR Lineups home screen" class="home-image home-image-top" width="1240" height="816" decoding="async" fetchpriority="high">
+<div class="home-card-body">
+<h2 class="card-title">Linux apps</h2>
+<p class="card-copy">Five GTK4 companions: lineups, datamines, squadron, leaks and hangar.</p>
+<a href="apps.html" class="card-link">Explore the apps →</a>
 </div>
 </article>
-<article style="background: #211a1e; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column">
-<img src="assets/mod-cover.jpg" alt="Pixtolero Historical Musics Mod cover: tanks, warship, aircraft and nation flags" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover">
-<div style="padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-family: 'Oswald', sans-serif; font-size: 38px; text-transform: uppercase">Sound mod</h2>
-<p style="margin: 0; color: #c9bcc3">Military marches and songs in your hangar, with victory and defeat themes per nation.</p>
-<a href="sound-mod.html" style="font-weight: 600; padding: 10px 0">Hear what's inside →</a>
+<article class="home-card">
+<img src="assets/mod-cover.webp" alt="Pixtolero Historical Musics Mod cover: tanks, warship, aircraft and nation flags" class="home-image" width="1280" height="720" decoding="async" loading="lazy">
+<div class="home-card-body">
+<h2 class="card-title">Sound mod</h2>
+<p class="card-copy">Military marches and songs in your hangar, with victory and defeat themes per nation.</p>
+<a href="sound-mod.html" class="card-link">Hear what's inside →</a>
 </div>
 </article>
-<article style="background: #211a1e; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column">
-<img src="assets/skin-kv.jpg" alt="KV tank in Pravda livery" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover">
-<div style="padding: 24px; display: flex; flex-direction: column; gap: 10px">
-<h2 style="margin: 0; font-family: 'Oswald', sans-serif; font-size: 38px; text-transform: uppercase">GuP skins</h2>
-<p style="margin: 0; color: #c9bcc3">School liveries inspired by Girls und Panzer, from Saunders to Kuromorimine.</p>
-<a href="gup-skins.html" style="font-weight: 600; padding: 10px 0">Open the garage →</a>
+<article class="home-card">
+<img src="assets/skin-kv.webp" alt="KV tank in Pravda livery" class="home-image" width="800" height="450" decoding="async" loading="lazy">
+<div class="home-card-body">
+<h2 class="card-title">GuP skins</h2>
+<p class="card-copy">School liveries inspired by Girls und Panzer, from Saunders to Kuromorimine.</p>
+<a href="gup-skins.html" class="card-link">Open the garage →</a>
 </div>
 </article>
 </section>
-<section style="margin-top: 72px">
-<h2 style="margin: 0 0 16px; font-family: 'Oswald', sans-serif; font-size: 40px; text-transform: uppercase">Latest updates</h2>
-<div id="news" style="display: flex; flex-direction: column">
-<div style="display: flex; flex-wrap: wrap; gap: 24px; padding: 18px 0; border-top: 1px solid #35292f"><span style="width: 110px; color: #a8989f"><time>23 Dec 2026</time></span><span style="width: 100px; font-weight: 600">App</span><span>WT Platoon v1.4.0</span></div>
-<div style="display: flex; flex-wrap: wrap; gap: 24px; padding: 18px 0; border-top: 1px solid #35292f"><span style="width: 110px; color: #a8989f"><time>23 Dec 2026</time></span><span style="width: 100px; font-weight: 600">App</span><span>Datamines Auto Analyzer v1.5.31</span></div>
-<div style="display: flex; flex-wrap: wrap; gap: 24px; padding: 18px 0; border-top: 1px solid #35292f"><span style="width: 110px; color: #a8989f"><time>22 Dec 2026</time></span><span style="width: 100px; font-weight: 600">App</span><span>My Hangar v0.10.4</span></div>
-<div style="display: flex; flex-wrap: wrap; gap: 24px; padding: 18px 0; border-top: 1px solid #35292f"><span style="width: 110px; color: #a8989f"><time>21 Dec 2026</time></span><span style="width: 100px; font-weight: 600">Skins</span><span>FIAT 6616 (and AUBL74) for Anzio</span></div>
+<section class="section-spacing-xl">
+<h2 class="section-title">Latest updates</h2>
+<div id="news" class="news-list">
+<div class="news-row"><span class="news-date"><time>23 Dec 2026</time></span><span class="news-type">App</span><span>WT Platoon v1.4.0</span></div>
+<div class="news-row"><span class="news-date"><time>23 Dec 2026</time></span><span class="news-type">App</span><span>Datamines Auto Analyzer v1.5.31</span></div>
+<div class="news-row"><span class="news-date"><time>22 Dec 2026</time></span><span class="news-type">App</span><span>My Hangar v0.10.4</span></div>
+<div class="news-row"><span class="news-date"><time>21 Dec 2026</time></span><span class="news-type">Skins</span><span>FIAT 6616 (and AUBL74) for Anzio</span></div>
 </div>
 </section>
-<section style="margin-top: 72px; padding: 40px; background: #211a1e; border-radius: 6px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
+<section class="join-panel">
 <div>
-<h2 style="margin: 0; font-family: 'Oswald', sans-serif; font-size: 40px; text-transform: uppercase">Join the crew</h2>
-<p style="margin: 8px 0 0; color: #c9bcc3">1,455 subscribers on WT Live. Feedback, skin requests and squad play on Discord.</p>
+<h2 class="section-title-flush">Join the crew</h2>
+<p class="panel-copy">1,455 subscribers on WT Live. Feedback, skin requests and squad play on Discord.</p>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="https://discord.gg/mfHUSGbaJN" style="padding: 14px 22px; background: #ffa05c; color: #151114; font-weight: 600; border-radius: 4px">Join Discord</a>
-<a href="https://live.warthunder.com/user/26566859/" style="padding: 13px 22px; border: 1px solid #ffa05c; border-radius: 4px">WT Live profile</a>
-<a href="https://github.com/pixtolero" style="padding: 13px 22px; border: 1px solid #ffa05c; border-radius: 4px">GitHub</a>
+<div class="actions">
+<a href="https://discord.gg/mfHUSGbaJN" class="button button-primary button-large">Join Discord</a>
+<a href="https://live.warthunder.com/user/26566859/" class="button button-secondary button-large">WT Live profile</a>
+<a href="https://github.com/pixtolero" class="button button-secondary button-large">GitHub</a>
 </div>
 </section>
-<footer style="padding: 40px 0; color: #a8989f; font-size: 15px">Unofficial fan-made content. Not affiliated with or endorsed by Gaijin Entertainment.</footer>
+<footer class="site-footer">Unofficial fan-made content. Not affiliated with or endorsed by Gaijin Entertainment.</footer>
 </div>
 </div>
 <script src="i18n.js"></script>
