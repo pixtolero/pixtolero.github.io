@@ -98,7 +98,7 @@
     'wt-myhangar': 'My Hangar',
     'wt-datamines-auto-analyzer': 'Datamines Auto Analyzer',
     'wt-br-lineups': 'BR Lineups',
-    'wt-platoon': 'WT Platoon',
+    'wt-platoon': 'Platoon',
     'wt-leeks': 'Leaks Tracker'
   };
   const newsList = document.getElementById('news');
