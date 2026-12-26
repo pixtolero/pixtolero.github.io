@@ -98,7 +98,7 @@
     'wt-myhangar': 'My Hangar',
     'wt-datamines-auto-analyzer': 'Datamines Auto Analyzer',
     'wt-br-lineups': 'BR Lineups',
-    'wt-platoon': 'WT Platoon',
+    'wt-platoon': 'Platoon',
     'wt-leeks': 'Leaks Tracker'
   };
   const newsList = document.getElementById('news');
@@ -216,8 +216,6 @@
     const { images, index } = state(current);
     big.src = images[index].src;
     big.alt = images[index].alt;
-    big.setAttribute('width', images[index].getAttribute('width'));
-    big.setAttribute('height', images[index].getAttribute('height'));
   };
   const step = (gallery, direction) => {
     const { images, index } = state(gallery);

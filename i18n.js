@@ -1003,33 +1003,33 @@ window.I18N = {
   "BR Lineups schermata 5",
   "BR Lineups скриншот 5"
  ],
- "WT Platoon screenshot 1": [
-  "WT Platoon capture d’écran 1",
-  "WT Platoon Screenshot 1",
-  "WT Platoon captura de pantalla 1",
-  "WT Platoon schermata 1",
-  "WT Platoon скриншот 1"
+ "Platoon screenshot 1": [
+  "Platoon capture d’écran 1",
+  "Platoon Screenshot 1",
+  "Platoon captura de pantalla 1",
+  "Platoon schermata 1",
+  "Platoon скриншот 1"
  ],
- "WT Platoon screenshot 2": [
-  "WT Platoon capture d’écran 2",
-  "WT Platoon Screenshot 2",
-  "WT Platoon captura de pantalla 2",
-  "WT Platoon schermata 2",
-  "WT Platoon скриншот 2"
+ "Platoon screenshot 2": [
+  "Platoon capture d’écran 2",
+  "Platoon Screenshot 2",
+  "Platoon captura de pantalla 2",
+  "Platoon schermata 2",
+  "Platoon скриншот 2"
  ],
- "WT Platoon screenshot 3": [
-  "WT Platoon capture d’écran 3",
-  "WT Platoon Screenshot 3",
-  "WT Platoon captura de pantalla 3",
-  "WT Platoon schermata 3",
-  "WT Platoon скриншот 3"
+ "Platoon screenshot 3": [
+  "Platoon capture d’écran 3",
+  "Platoon Screenshot 3",
+  "Platoon captura de pantalla 3",
+  "Platoon schermata 3",
+  "Platoon скриншот 3"
  ],
- "WT Platoon screenshot 4": [
-  "WT Platoon capture d’écran 4",
-  "WT Platoon Screenshot 4",
-  "WT Platoon captura de pantalla 4",
-  "WT Platoon schermata 4",
-  "WT Platoon скриншот 4"
+ "Platoon screenshot 4": [
+  "Platoon capture d’écran 4",
+  "Platoon Screenshot 4",
+  "Platoon captura de pantalla 4",
+  "Platoon schermata 4",
+  "Platoon скриншот 4"
  ],
  "Leaks Tracker screenshot 1": [
   "Leaks Tracker capture d’écran 1",
