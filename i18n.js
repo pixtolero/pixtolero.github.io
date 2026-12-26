@@ -834,5 +834,222 @@ window.I18N = {
   "Skins no oficiales de fans. Girls und Panzer y War Thunder pertenecen a sus propietarios.",
   "Skin amatoriali non ufficiali. Girls und Panzer e War Thunder appartengono ai rispettivi proprietari.",
   "Неофициальные фанатские скины. Права на Girls und Panzer и War Thunder принадлежат владельцам."
+ ],
+ "Language": [
+  "Langue",
+  "Sprache",
+  "Idioma",
+  "Lingua",
+  "Язык"
+ ],
+ "Zoom": [
+  "Zoom",
+  "Zoom",
+  "Zoom",
+  "Zoom",
+  "Масштаб"
+ ],
+ "Previous screenshot": [
+  "Capture précédente",
+  "Vorheriger Screenshot",
+  "Captura anterior",
+  "Schermata precedente",
+  "Предыдущий скриншот"
+ ],
+ "Next screenshot": [
+  "Capture suivante",
+  "Nächster Screenshot",
+  "Captura siguiente",
+  "Schermata successiva",
+  "Следующий скриншот"
+ ],
+ "Close": [
+  "Fermer",
+  "Schließen",
+  "Cerrar",
+  "Chiudi",
+  "Закрыть"
+ ],
+ "Screenshot": [
+  "Capture d’écran",
+  "Screenshot",
+  "Captura de pantalla",
+  "Schermata",
+  "Скриншот"
+ ],
+ "App": [
+  "Application",
+  "App",
+  "Aplicación",
+  "Applicazione",
+  "Приложение"
+ ],
+ "Skins": [
+  "Skins",
+  "Skins",
+  "Skins",
+  "Skins",
+  "Скины"
+ ],
+ "BR Lineups home screen": [
+  "BR Lineups, écran d’accueil",
+  "BR Lineups Startbildschirm",
+  "BR Lineups pantalla de inicio",
+  "BR Lineups schermata home",
+  "BR Lineups главный экран"
+ ],
+ "KV tank in Pravda livery": [
+  "Char KV dans la livrée Pravda",
+  "KV-Panzer in Pravda-Lackierung",
+  "Tanque KV con librea Pravda",
+  "Carro armato KV con livrea Pravda",
+  "Танк KV в расцветке Pravda"
+ ],
+ "Pixtolero Historical Musics Mod cover: tanks, warship, aircraft and nation flags": [
+  "Couverture du mod Pixtolero Historical Musics : chars, navire, avions et drapeaux nationaux",
+  "Cover des Mods Pixtolero Historical Musics: Panzer, Kriegsschiff, Flugzeuge und Nationalsflaggen",
+  "Portada del mod Pixtolero Historical Musics: tanques, buque, aviones y banderas nacionales",
+  "Copertina del mod Pixtolero Historical Musics: carri, nave, aerei e bandiere nazionali",
+  "Обложка мода Pixtolero Historical Musics: танки, корабль, самолеты и флаги стран"
+ ],
+ "My Hangar screenshot 1": [
+  "My Hangar capture d’écran 1",
+  "My Hangar Screenshot 1",
+  "My Hangar captura de pantalla 1",
+  "My Hangar schermata 1",
+  "My Hangar скриншот 1"
+ ],
+ "My Hangar screenshot 2": [
+  "My Hangar capture d’écran 2",
+  "My Hangar Screenshot 2",
+  "My Hangar captura de pantalla 2",
+  "My Hangar schermata 2",
+  "My Hangar скриншот 2"
+ ],
+ "My Hangar screenshot 3": [
+  "My Hangar capture d’écran 3",
+  "My Hangar Screenshot 3",
+  "My Hangar captura de pantalla 3",
+  "My Hangar schermata 3",
+  "My Hangar скриншот 3"
+ ],
+ "My Hangar screenshot 4": [
+  "My Hangar capture d’écran 4",
+  "My Hangar Screenshot 4",
+  "My Hangar captura de pantalla 4",
+  "My Hangar schermata 4",
+  "My Hangar скриншот 4"
+ ],
+ "My Hangar screenshot 5": [
+  "My Hangar capture d’écran 5",
+  "My Hangar Screenshot 5",
+  "My Hangar captura de pantalla 5",
+  "My Hangar schermata 5",
+  "My Hangar скриншот 5"
+ ],
+ "Datamines Auto Analyzer screenshot 1": [
+  "Datamines Auto Analyzer capture d’écran 1",
+  "Datamines Auto Analyzer Screenshot 1",
+  "Datamines Auto Analyzer captura de pantalla 1",
+  "Datamines Auto Analyzer schermata 1",
+  "Datamines Auto Analyzer скриншот 1"
+ ],
+ "Datamines Auto Analyzer screenshot 2": [
+  "Datamines Auto Analyzer capture d’écran 2",
+  "Datamines Auto Analyzer Screenshot 2",
+  "Datamines Auto Analyzer captura de pantalla 2",
+  "Datamines Auto Analyzer schermata 2",
+  "Datamines Auto Analyzer скриншот 2"
+ ],
+ "Datamines Auto Analyzer screenshot 3": [
+  "Datamines Auto Analyzer capture d’écran 3",
+  "Datamines Auto Analyzer Screenshot 3",
+  "Datamines Auto Analyzer captura de pantalla 3",
+  "Datamines Auto Analyzer schermata 3",
+  "Datamines Auto Analyzer скриншот 3"
+ ],
+ "BR Lineups screenshot 1": [
+  "BR Lineups capture d’écran 1",
+  "BR Lineups Screenshot 1",
+  "BR Lineups captura de pantalla 1",
+  "BR Lineups schermata 1",
+  "BR Lineups скриншот 1"
+ ],
+ "BR Lineups screenshot 2": [
+  "BR Lineups capture d’écran 2",
+  "BR Lineups Screenshot 2",
+  "BR Lineups captura de pantalla 2",
+  "BR Lineups schermata 2",
+  "BR Lineups скриншот 2"
+ ],
+ "BR Lineups screenshot 3": [
+  "BR Lineups capture d’écran 3",
+  "BR Lineups Screenshot 3",
+  "BR Lineups captura de pantalla 3",
+  "BR Lineups schermata 3",
+  "BR Lineups скриншот 3"
+ ],
+ "BR Lineups screenshot 4": [
+  "BR Lineups capture d’écran 4",
+  "BR Lineups Screenshot 4",
+  "BR Lineups captura de pantalla 4",
+  "BR Lineups schermata 4",
+  "BR Lineups скриншот 4"
+ ],
+ "BR Lineups screenshot 5": [
+  "BR Lineups capture d’écran 5",
+  "BR Lineups Screenshot 5",
+  "BR Lineups captura de pantalla 5",
+  "BR Lineups schermata 5",
+  "BR Lineups скриншот 5"
+ ],
+ "WT Platoon screenshot 1": [
+  "WT Platoon capture d’écran 1",
+  "WT Platoon Screenshot 1",
+  "WT Platoon captura de pantalla 1",
+  "WT Platoon schermata 1",
+  "WT Platoon скриншот 1"
+ ],
+ "WT Platoon screenshot 2": [
+  "WT Platoon capture d’écran 2",
+  "WT Platoon Screenshot 2",
+  "WT Platoon captura de pantalla 2",
+  "WT Platoon schermata 2",
+  "WT Platoon скриншот 2"
+ ],
+ "WT Platoon screenshot 3": [
+  "WT Platoon capture d’écran 3",
+  "WT Platoon Screenshot 3",
+  "WT Platoon captura de pantalla 3",
+  "WT Platoon schermata 3",
+  "WT Platoon скриншот 3"
+ ],
+ "WT Platoon screenshot 4": [
+  "WT Platoon capture d’écran 4",
+  "WT Platoon Screenshot 4",
+  "WT Platoon captura de pantalla 4",
+  "WT Platoon schermata 4",
+  "WT Platoon скриншот 4"
+ ],
+ "Leaks Tracker screenshot 1": [
+  "Leaks Tracker capture d’écran 1",
+  "Leaks Tracker Screenshot 1",
+  "Leaks Tracker captura de pantalla 1",
+  "Leaks Tracker schermata 1",
+  "Leaks Tracker скриншот 1"
+ ],
+ "Leaks Tracker screenshot 2": [
+  "Leaks Tracker capture d’écran 2",
+  "Leaks Tracker Screenshot 2",
+  "Leaks Tracker captura de pantalla 2",
+  "Leaks Tracker schermata 2",
+  "Leaks Tracker скриншот 2"
+ ],
+ "Leaks Tracker screenshot 3": [
+  "Leaks Tracker capture d’écran 3",
+  "Leaks Tracker Screenshot 3",
+  "Leaks Tracker captura de pantalla 3",
+  "Leaks Tracker schermata 3",
+  "Leaks Tracker скриншот 3"
  ]
 };
